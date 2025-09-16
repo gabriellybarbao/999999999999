@@ -1,0 +1,47 @@
+Programa para Gerenciamento de Ingressos
+Python
+
+# Definindo o número total de ingressos e o limite de convidados
+ingressos_disponiveis = 100
+limite_convidados = 20
+
+# Solicitando a quantidade de cada tipo de participante
+alunos = int(input("Digite o número de alunos: "))
+monitores = int(input("Digite o número de monitores: "))
+convidados = int(input("Digite o número de convidados: "))
+
+# Calculando o total de pessoas
+total_pessoas = alunos + monitores + convidados
+
+# Verificando as condições
+if total_pessoas > ingressos_disponiveis:
+    # Primeira verificação: total de pessoas excede os ingressos
+    print("O número total de pessoas excede a capacidade de 100 ingressos.")
+elif convidados > limite_convidados:
+    # Segunda verificação: número de convidados excede o limite
+    print("O número de convidados excede o limite de 20.")
+else:
+    # Se todas as condições forem atendidas
+    print("O evento pode ser realizado! O número total de pessoas é de", total_pessoas, "e o número de convidados está dentro do limite.")
+Como o Programa Funciona
+Definição das Variáveis: O programa começa definindo duas variáveis:
+
+ingressos_disponiveis: A capacidade máxima do evento, que é 100.
+
+limite_convidados: O número máximo de convidados, que é 20.
+
+Entrada de Dados: Em seguida, o programa pede ao usuário para digitar a quantidade de alunos, monitores e convidados. A função int(input()) converte a entrada do usuário (que é texto) para um número inteiro.
+
+Cálculo do Total: A variável total_pessoas é calculada somando os valores digitados para alunos, monitores e convidados.
+
+Verificação das Regras:
+
+O programa usa a estrutura if/elif/else para verificar as regras.
+
+Primeiro, ele verifica se total_pessoas é maior que 100. Se for, uma mensagem de erro é exibida.
+
+Se a primeira condição for falsa (ou seja, se houver 100 pessoas ou menos), o programa verifica a próxima regra: se convidados é maior que 20. Se for, outra mensagem de erro é exibida.
+
+Se ambas as condições forem falsas (o total de pessoas não ultrapassou 100 e o número de convidados não ultrapassou 20), a mensagem final de sucesso é exibida, informando que o evento pode ser realizado.
+
+
